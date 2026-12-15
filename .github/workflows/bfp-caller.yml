@@ -1,0 +1,9 @@
+name: B2 isolated caller
+on:
+  push:
+    branches: [bfp-b2v2-c1cf601f4ad1-35ded2]
+permissions:
+  contents: read
+jobs:
+  verify:
+    uses: ./.github/workflows/ci.yml
